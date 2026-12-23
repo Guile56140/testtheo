@@ -1,0 +1,59 @@
+.blueButton {
+    display: flex;
+    justify-content: center;
+    flex: 1 0 0;
+    padding: 12px 16px;
+
+    color: white;
+    font-weight: var(--body-highlight-weight);
+    background-color: var(--principal-blue);
+    border: none;
+    border-radius: 50rem;
+}
+
+.blueButton:hover {
+    background-color: var(--dark-blue);
+}
+
+.greyButton {
+    display: flex;
+    justify-content: center;
+    flex: 1 0 0;
+    padding: 11px 15px;
+
+    color: black;
+    font-weight: var(--body-highlight-weight);
+    background-color: var(--light-grey);
+
+    border-radius: 50rem;
+    border: 1px solid var(--grey);
+}
+
+.greyButton:hover {
+    background-color: var(--light-grey2);
+}
+
+.blueButton:active,
+.greyButton:active {
+    padding: 10px 14px;
+
+    color: var(--principal-blue);
+    border: 2px solid var(--principal-blue);
+    background-color: transparent;
+}
+
+.blueButton:disabled,
+.greyButton:disabled {
+    padding: 12px 16px;
+
+    border: none;
+    background-color: #BABABA;
+    color: var(--dark-grey);
+}
+
+.buttonGroup {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0.5rem;
+    align-self: stretch;
+}

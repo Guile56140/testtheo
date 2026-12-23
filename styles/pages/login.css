@@ -1,0 +1,93 @@
+main {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ============== LOGIN SECTION ============== */
+
+#login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+
+    text-align: center;
+}
+
+#login .loginMethod {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+    background-color: white;
+    border-radius: 50rem;
+}
+
+#login .loginMethod button {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    
+    border: none;
+    border-radius: 50rem;
+    background-color: inherit;
+
+    cursor: pointer;
+}
+
+#login .loginMethod button.active {
+    background-color: var(--principal-blue);
+    color: white;
+}
+
+/* ============== FORM ============== */
+
+#login__form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#login__form .form__input {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#login__form .form__input label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+#login__form .form__input label svg {
+    color: black;
+}
+
+#login__form .form__input input {
+    width: 100%;
+    padding: 0.5rem 0.75rem 0.5rem;
+
+    border-radius: 50rem;
+    border: 1px solid var(--grey);
+    
+}
+
+#login__form .form__input .input__forgotPassword {
+    width: 100%;
+
+    font-weight: var(--body-weight);
+    color: var(--dark-blue);
+    text-align: end;
+}
+
+/* ============== CONTACT MESSAGE ============== */
+main > p {
+    text-align: center;
+}
+
+main > p > a {
+    color: var(--dark-blue);
+}

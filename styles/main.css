@@ -1,0 +1,133 @@
+@import 'components/header.css';
+@import 'components/footer.css';
+@import 'components/button.css';
+@import 'components/card.css';
+
+/* instrument-sans-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../assets/fonts/instrument-sans-v4-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* instrument-sans-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../assets/fonts/instrument-sans-v4-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* dm-sans-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../assets/fonts/dm-sans-v17-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* dm-sans-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../assets/fonts/dm-sans-v17-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root {
+    /* Color config */
+    --dark-blue2: #002044;
+    --dark-blue: #0066C4;
+    --principal-blue: #0084FF;
+    --dark-grey: #505050;
+    --grey: #848484;
+    --light-grey2: #C2C2C2;
+    --light-grey: #F4F4F4;
+    --red: #E31111;
+    --orange: #D36900;
+    --vert: #49C249;
+
+    /* Font config */
+    --title-font: "Instrument Sans";
+    --body-font: "DM Sans";
+
+    --header-size: 2rem;
+    --title-size: 1.5rem;
+    --body-size: 1rem;
+
+    --header-weight: 500;
+    --title-weight: 600;
+    --body-highlight-weight: 600;
+    --body-weight: 400;
+
+    /* Box shadows */
+    --elevation: 0 8px 12px 6px rgba(0, 0, 0, 0.15), 0 4px 4px 0 rgba(0, 0, 0, 0.30);
+    --small-elevation: 0 1px 2px 0 rgba(0, 0, 0, 0.30), 0 1px 3px 1px rgba(0, 0, 0, 0.15);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Text config */
+h1 {
+    font-family: var(--title-font);
+    font-size: var(--header-size);
+    font-weight: var(--header-weight);
+}
+
+h2,
+h3,
+h4 {
+    font-family: var(--title-font);
+    font-size: var(--title-size);
+    font-weight: var(--title-weight);
+}
+
+button,
+label,
+a {
+    font-family: var(--body-font);
+    font-size: var(--body-size);
+    font-weight: var(--body-highlight-weight)
+}
+
+input,
+p {
+    font-family: var(--body-font);
+    font-size: var(--body-size);
+    font-weight: var(--body-weight);
+}
+
+.blueText {
+    color: var(--principal-blue);
+}
+
+/* Page config */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    background-color: var(--light-grey);
+}
+
+.hidden {
+    display: none;
+}

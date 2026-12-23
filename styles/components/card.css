@@ -1,0 +1,89 @@
+/* ============== A PROPOS CARD ============== */
+.aPropos__card {
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: var(--elevation);
+}
+
+.aPropos__card div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+    align-self: stretch;
+}
+
+.aPropos__card div h3 {
+    padding: 0.25rem 0.5rem;
+    width: fit-content;
+    
+    background-color: rgba(0, 132, 255, 0.15);
+    border-radius: 50rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* ============== POURQUOI NOUS CARD ============== */
+.pourquoiNous__card {
+    padding: 0.5rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: var(--small-elevation);
+}
+
+.pourquoiNous__card div {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.pourquoiNous__card div svg {
+    height: 1rem;
+    color: var(--principal-blue);
+}
+
+.pourquoiNous__card div h3 {
+    font-size: 1rem;
+}
+
+/* ============== FAQ CARD ============== */
+.questions__card {
+    width: 100%;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: var(--small-elevation);
+
+    cursor: pointer;
+}
+
+.questions__card .card__title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.questions__card .card__title h3 {
+    font-size: 1rem;
+}
+
+.questions__card .card__title svg {
+    height: 1.5rem;
+}
+
+.questions__card .card__title svg.rotated {
+    transform: rotate(180deg);
+}

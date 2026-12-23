@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoDrive Autopartage</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/pages/login.css">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="assets/img/logo-mini.svg" alt="EcoDrive"></a>
+
+        <nav>
+            <button id="header__menuHamburger">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.72 5.19h18.56M2.72 11.94h18.56M2.72 18.81h18.56" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="login">
+            <div>
+                <h2>Connexion</h2>
+                <p>Connectez vous à votre compte</p>
+            </div>
+
+            <div class="loginMethod">
+                <button class="active">Connexion</button>
+                <button>Inscription</button>
+            </div>
+
+            <form action="" method="get" id="login__form">
+                <div class="form__input">
+                    <label for="email">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6666 3.99999C14.6666 3.26666 14.0666 2.66666 13.3333 2.66666H2.66665C1.93331 2.66666 1.33331 3.26666 1.33331 3.99999M14.6666 3.99999V12C14.6666 12.7333 14.0666 13.3333 13.3333 13.3333H2.66665C1.93331 13.3333 1.33331 12.7333 1.33331 12V3.99999M14.6666 3.99999L7.99998 8.66666L1.33331 3.99999" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+                        </svg>
+                        Email
+                    </label>
+                    <input type="email" name="email" placeholder="exemple@email.com">
+                </div>
+
+                <div class="form__input">
+                    <label for="password">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6666 3.99999C14.6666 3.26666 14.0666 2.66666 13.3333 2.66666H2.66665C1.93331 2.66666 1.33331 3.26666 1.33331 3.99999M14.6666 3.99999V12C14.6666 12.7333 14.0666 13.3333 13.3333 13.3333H2.66665C1.93331 13.3333 1.33331 12.7333 1.33331 12V3.99999M14.6666 3.99999L7.99998 8.66666L1.33331 3.99999" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+                        </svg>
+                        Mot de passe
+                    </label>
+                    <input type="password" name="password" placeholder="Mot de passe">
+                    <a class="input__forgotPassword" href="#">Mot de passe oublié ?</a>
+                </div>
+
+                <input type="submit" class="blueButton" value="Louer un véhicule"/>
+            </form>
+        </section>
+
+        <p>Vous avez besoin d'aide ? <a href="#">Contactez nous</a></p>
+    </main>
+
+        <footer>
+        <div>
+            <div class="footer__column">
+                <a href="#">CGU</a>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Politique de confidentialité</a>
+            </div>
+            <div class="footer__column">
+                <a href="index.html#faq">FAQ</a>
+                <a href="#">Nous contacter</a>
+            </div>
+            <div class="footer__medias">
+                <a href="#"><img src="assets/icon/x.svg" alt="X"></a>
+                <a href="#"><img src="assets/icon/facebook.svg" alt="Facebook"></a>
+                <a href="#"><img src="assets/icon/instagram.svg" alt="Instagram"></a>
+            </div>
+        </div>
+        <p>© EcoDrive 2026 - Tout droits réservés</p>
+    </footer>
+</body>
+</html>
